@@ -1,0 +1,121 @@
+.main {
+    min-height: 100vh;
+}
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 64px;
+    padding: 180px 24px 100px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.heroLeft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 600px;
+}
+
+.heroTitle {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: -3.2px;
+    line-height: 1.1;
+    color: var(--foreground);
+}
+
+.heroActions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.primaryButton {
+    padding: 14px 28px;
+    background: var(--foreground);
+    color: var(--background);
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.primaryButton:hover {
+    background: transparent;
+    color: var(--foreground);
+    box-shadow: var(--shadow-border);
+}
+
+.secondaryButton {
+    padding: 14px 28px;
+    background: #111111;
+    box-shadow: var(--shadow-border);
+    color: var(--foreground);
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.secondaryButton:hover {
+    background: #1a1a1a;
+    box-shadow: var(--shadow-border-light);
+}
+
+.actionCaption {
+    margin-top: 16px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.heroRight {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.heroImage {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 140px;
+    }
+
+    .heroLeft {
+        max-width: 100%;
+    }
+
+    .heroRight {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .heroTitle {
+        font-size: 48px;
+        letter-spacing: -2.4px;
+    }
+    .heroText {
+        font-size: 16px;
+    }
+}

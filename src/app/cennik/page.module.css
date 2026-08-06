@@ -1,0 +1,251 @@
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 120px 24px;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.heroContent {
+    max-width: 800px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: -2.4px;
+    color: var(--foreground);
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* TOGGLE */
+.toggleWrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    background: #050505;
+    padding: 12px 20px;
+    border-radius: 9999px;
+    border: 1px solid var(--border-light);
+}
+
+.toggleLabel {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.toggleLabelActive {
+    color: var(--foreground);
+}
+
+.toggle {
+    width: 44px;
+    height: 24px;
+    background: #333;
+    border-radius: 9999px;
+    position: relative;
+    transition: background 0.2s ease;
+}
+
+.toggleOn {
+    background: var(--link-blue);
+}
+
+.toggleKnob {
+    width: 18px;
+    height: 18px;
+    background: var(--foreground);
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.2s ease;
+}
+
+.toggleOn .toggleKnob {
+    transform: translateX(20px);
+}
+
+/* LAYOUT */
+.mainContent {
+    display: flex;
+    gap: 64px;
+    align-items: flex-start;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: sticky;
+    top: 100px;
+    width: 250px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-self: flex-start;
+    height: max-content;
+}
+
+.sidebarLink {
+    padding: 10px 16px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    border-left: 2px solid transparent;
+    transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebarLink:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--foreground);
+}
+
+.sidebarLinkActive {
+    background: rgba(10, 114, 239, 0.08);
+    color: var(--foreground);
+    border-left-color: var(--link-blue);
+}
+
+/* SECTIONS */
+.sections {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.section {
+    scroll-margin-top: 100px;
+}
+
+.sectionTitle {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    color: var(--foreground);
+    margin-bottom: 24px;
+}
+
+.sectionDesc {
+    font-size: 16px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 800px;
+}
+
+/* TABLES */
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    background: #050505;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th {
+    padding: 16px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-light);
+    background: rgba(255, 255, 255, 0.02);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    padding: 20px 24px;
+    font-size: 14px;
+    color: var(--foreground);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.tableName {
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.tablePrice {
+    font-weight: 600;
+    color: var(--link-blue);
+    white-space: nowrap;
+}
+
+@media (max-width: 992px) {
+    .mainContent {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        position: static;
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--border-light);
+        margin-bottom: -40px;
+    }
+    
+    .sidebarLink {
+        white-space: nowrap;
+        width: auto;
+        border-left: none;
+        border-bottom: 2px solid transparent;
+        border-radius: 6px 6px 0 0;
+    }
+
+    .sidebarLinkActive {
+        border-left-color: transparent;
+        border-bottom-color: var(--link-blue);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+    }
+    
+    .title {
+        font-size: 36px;
+    }
+}

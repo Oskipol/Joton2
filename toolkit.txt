@@ -1,0 +1,70 @@
+WordPress wygodnie obsłużony.
+
+Czym jest WordPress Toolkit
+
+WordPress Toolkit to zintegrowane środowisko zarządzania instalacjami WordPress z poziomu panelu hostingowego. Pozwala kontrolować wiele instancji WordPress przez jeden interfejs — instalacja, aktualizacje, backup, staging, zarządzanie pluginami i motywy – bez konieczności logowania się do każdego wp-admin osobno.
+Toolkit jest dostępny natywnie w panelu admina na wszystkich pakietach hostingowych Joton Cloud. Nie wymaga dodatkowej konfiguracji ani instalacji zewnętrznych narzędzi.
+
+Nasze narzędzia działają tak samo dobrze z WordPress jak i z dodatkiem WooCommerce, zamieniającym witrynę w sklep internetowy. Oprócz rzeczy tak podstawowych, jak długie utrzymywanie kopii bezpieczeństwa, automatyczne certyfikaty SSL czy powiadomienia na zewnętrznym komunikatorze, posiadamy niespotykane nigdzie indziej ustawienia aktualizacji poszczególnych pluginów czy też funkcję dla zaawansowanych użytkowników i programistów. W skład pakietu wchodzi narzędzie do zabezpieczania panelu logowania wp-admin oraz funkcję staging, oraz klonowania aplikacji, wspomagające wprowadzenie zmian i nowych wersji.
+
+Dla kogo:
+
+Agencje zarządzające wieloma stronami klientów (5–50+ instalacji)
+Developerzy WordPress pracujący nad wieloma projektami jednocześnie Firmy z wieloma subdomenami lub multi sitami
+Administratorzy potrzebujący szybkiego dostępu do wszystkich instalacji
+Powiadomienia slack
+
+Powiadomienia o ważnych sprawach na wspólnym kanale slack ułatwia prace w zespole osób odpowiedzialnych za witryny WordPress
+
+Backup do 30 dni
+
+Kopie są dostępne w panelu gotowe na każdą okazję. Wybrane pakiety posiadają wykonywanie kopii plików na żądanie. 
+
+Let’s Encrypt
+
+Automatyczne instalacje i odnawianie darmowych certyfikatów SSL dla każdej witryny skierowanej na nasz hosting
+
+Tryb debugowania
+
+
+WP_DEBUG
+Debugowanie WordPressa to proces znajdowania i naprawiania błędów w kodzie, co pomaga w lepszym zrozumieniu, dlaczego coś może nie działać zgodnie z oczekiwaniami. Jest to istotne zwłaszcza dla programistów, którzy pracują nad rozwinięciem lub dostosowywaniem witryn opartych na WordPressie. Tryb WP_DEBUG jest funkcją w WordPressie, która pozwala na włączenie trybu debugowania. Kiedy jest włączony, WordPress zaczyna rejestrować błędy, ostrzeżenia i informacje diagnostyczne. To ułatwia identyfikację problemów w kodzie.  Pamiętaj, aby wyłączyć tryb debugowania na stronie produkcyjnej, ponieważ może on wyświetlać informacje diagnostyczne, które nie powinny być publicznie dostępne.
+
+Staging
+Twórz strony testowe i pracuj niezależnie od wersji „live”. Jednym kliknięciem wgrasz zaakceptowane zmiany na wersję produkcyjną. Staging WordPressa umożliwia wprowadzanie zmian, aktualizacji lub wgrania nowego oprogramowania na kopii witryny, która nie jest jeszcze dostępna publicznie. Możesz przetestować wszystkie zmiany i upewnić się, że działają poprawnie, zanim zostaną wdrożone na żywo. To pomaga uniknąć ewentualnych problemów związanych z nowymi funkcjami czy aktualizacjami.
+
+Staging — środowisko testowe dla zmian przed wdrożeniem na produkcję
+
+
+Zarządzanie użytkownikami
+
+
+Użytkownicy w WordPress
+Bez wysiłku i tracenia czasu dodasz nowych administratorów do swojej strony czy klepu internetowego. W razie potrzeby ustawisz nowe hasła czy też maile. A konta osób, które już nie powinny mieć dostępu mogą być szybko dezaktywowane.
+
+WP Plugins
+Dzięki narzędziom do zarządzania pluginami możesz z poziomu admina wykonać wiele operacji, których obsługa w klasyczny sposób może być bardzo czasochłonna. Bez potrzeby logowania się do każdego kokpitu WordPressa ustawisz takie opcje jak pojedyncze lub automatyczne aktualizacje, aktywujesz lub dezaktywujesz twoje pluginy, a nawet je usuniesz lub zainstalujesz nowe.
+
+Obsługa pluginów
+
+
+WordPress SSO — logowanie do wszystkich stron bez zapamiętywania haseł
+
+
+Szybkie logowanie
+Single Sign-On pozwala zalogować się do dowolnej instalacji WordPress bezpośrednio z Toolkit — bez znajomości hasła użytkownika WordPres
+
+Jak działa:
+1. W Toolkit kliknij "Log in to WordPress" przy wybranej instalacji
+2. System generuje jednorazowy token autoryzacyjny (ważny 60 sekund)
+3. Automatyczne przekierowanie do wp-admin z zalogowaniem jako admin
+Bezpieczeństwo:
+
+- Token jest ważny tylko przez 60 sekund i tylko dla jednego użycia
+- Wymaga wcześniejszego zalogowania do panelu Plesk (2FA jeśli włączone)
+- Logi SSO są zapisywane w audit log panelu
+
+Zastosowania:
+- Zarządzasz 30 stronami klientów — nie musisz pamiętać 30 haseł
+- Jeden z developerów potrzebuje tymczasowego dostępu do wp-admin → SSO zamiast zmiany hasła
+- Szybki dostęp do instalacji bez wpisywania danych dostępowych

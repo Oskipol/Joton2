@@ -1,0 +1,44 @@
+.section {
+    width: 100%;
+    padding: 80px 24px 100px;
+    border-top: 1px solid var(--border-light);
+}
+
+.inner {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: var(--foreground);
+    margin-bottom: 32px;
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.body p {
+    font-size: 18px;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+    .section {
+        padding: 60px 20px 80px;
+    }
+
+    .title {
+        font-size: 22px;
+    }
+
+    .body p {
+        font-size: 16px;
+    }
+}

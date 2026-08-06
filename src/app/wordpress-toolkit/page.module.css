@@ -1,0 +1,121 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 24px 60px;
+    text-align: center;
+    background: radial-gradient(circle at top center, rgba(10, 114, 239, 0.15) 0%, transparent 50%);
+}
+
+.heroLabel {
+    display: inline-block;
+    font-family: var(--font-geist-mono), monospace;
+    font-size: 14px;
+    color: var(--link-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: rgba(50, 145, 255, 0.1);
+    border: 1px solid rgba(50, 145, 255, 0.2);
+}
+
+.heroTitle {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: var(--foreground);
+    margin-bottom: 24px;
+    max-width: 800px;
+    line-height: 1.1;
+}
+
+.heroText {
+    font-size: 20px;
+    color: var(--text-secondary);
+    max-width: 800px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.section {
+    padding: 80px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.sectionTitle {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+}
+
+.sectionText {
+    color: var(--text-secondary);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 800px;
+}
+
+.targetAudience {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.targetCard {
+    background: #0a0a0a;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 32px;
+    transition: all 0.3s ease;
+}
+
+.targetCard:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.targetIcon {
+    color: var(--develop-blue);
+    margin-bottom: 20px;
+}
+
+.targetTitle {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--foreground);
+}
+
+.targetDesc {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .heroTitle {
+        font-size: 40px;
+    }
+    
+    .heroText {
+        font-size: 18px;
+    }
+    
+    .section {
+        padding: 60px 24px;
+    }
+}

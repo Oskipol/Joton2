@@ -1,0 +1,467 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ─── HERO ─────────────────────────────────────────────── */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 140px 24px 80px;
+    text-align: center;
+    background: radial-gradient(circle at top center, rgba(245, 166, 35, 0.12) 0%, transparent 60%);
+}
+
+.heroLabel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #f5a623;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 24px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    background: rgba(245, 166, 35, 0.08);
+    border: 1px solid rgba(245, 166, 35, 0.2);
+}
+
+.heroTitle {
+    font-size: 72px;
+    font-weight: 700;
+    letter-spacing: -3px;
+    color: var(--foreground);
+    margin-bottom: 28px;
+    line-height: 1.05;
+}
+
+.heroTitle span {
+    color: #f5a623;
+}
+
+.heroText {
+    font-size: 20px;
+    color: var(--text-secondary);
+    max-width: 640px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.heroCta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ctaPrimary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: #f5a623;
+    color: #000;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 8px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ctaPrimary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.ctaSecondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text-secondary);
+    font-size: 15px;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.ctaSecondary:hover {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: var(--foreground);
+}
+
+/* ─── STATS ─────────────────────────────────────────────── */
+.statsSection {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+    width: 100%;
+}
+
+.statsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.statCard {
+    background: #0a0a0a;
+    border: 1px solid rgba(245, 166, 35, 0.15);
+    border-radius: 16px;
+    padding: 36px 28px;
+    text-align: center;
+    transition: border-color 0.2s ease;
+}
+
+.statCard:hover {
+    border-color: rgba(245, 166, 35, 0.3);
+}
+
+.statValue {
+    font-size: 48px;
+    font-weight: 700;
+    color: #f5a623;
+    letter-spacing: -2px;
+    margin-bottom: 8px;
+    font-variant-numeric: tabular-nums;
+}
+
+.statLabel {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+/* ─── SHARED SECTION ─────────────────────────────────────── */
+.section {
+    padding: 64px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.sectionHeader {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.sectionTitle {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: var(--foreground);
+    margin-bottom: 12px;
+    line-height: 1.15;
+}
+
+.sectionDesc {
+    font-size: 17px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ─── HOW IT WORKS ───────────────────────────────────────── */
+.stepsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    position: relative;
+}
+
+.stepCard {
+    background: #0a0a0a;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 36px 32px;
+    position: relative;
+}
+
+.stepCard:not(:last-child) {
+    margin-right: 20px;
+}
+
+.stepNumber {
+    font-size: 13px;
+    font-weight: 700;
+    color: #f5a623;
+    letter-spacing: 0.1em;
+    margin-bottom: 16px;
+    font-family: var(--font-geist-mono), monospace;
+}
+
+.stepTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--foreground);
+    margin-bottom: 12px;
+    letter-spacing: -0.4px;
+}
+
+.stepDesc {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.stepArrow {
+    position: absolute;
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-tertiary);
+    z-index: 1;
+}
+
+/* ─── FEATURE GRID ───────────────────────────────────────── */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background: #0a0a0a;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--card-color, #333);
+    opacity: 0.4;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover {
+    border-color: rgba(255, 255, 255, 0.12);
+    transform: translateY(-3px);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.iconWrapper {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: var(--icon-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    color: var(--icon-color);
+}
+
+.cardTitle {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--foreground);
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.cardText {
+    color: var(--text-secondary);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ─── SUPPORT ────────────────────────────────────────────── */
+.supportRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.supportCard {
+    background: #0a0a0a;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.supportIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.supportTitle {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--foreground);
+    letter-spacing: -0.4px;
+}
+
+.supportText {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.65;
+    flex: 1;
+}
+
+.supportLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.2s ease;
+    margin-top: 4px;
+}
+
+.supportLink:hover {
+    color: var(--foreground);
+}
+
+/* ─── FAQ ────────────────────────────────────────────────── */
+.faqList {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faqItem {
+    background: #0a0a0a;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.faqItem:hover,
+.faqItemOpen {
+    border-color: rgba(245, 166, 35, 0.2);
+}
+
+.faqBtn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 24px;
+    background: transparent;
+    border: none;
+    color: var(--foreground);
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+}
+
+.faqChevron {
+    flex-shrink: 0;
+    color: var(--text-tertiary);
+    transition: transform 0.25s ease;
+}
+
+.faqChevronOpen {
+    transform: rotate(180deg);
+}
+
+.faqBody {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.25s ease;
+}
+
+.faqItemOpen .faqBody {
+    grid-template-rows: 1fr;
+}
+
+.faqBodyInner {
+    overflow: hidden;
+}
+
+.faqAnswer {
+    padding: 0 24px 22px;
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .heroTitle {
+        font-size: 52px;
+    }
+
+    .statsRow {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .stepsRow {
+        grid-template-columns: 1fr;
+    }
+
+    .stepCard:not(:last-child) {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .stepArrow {
+        display: none;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supportRow {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .heroTitle {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .heroText {
+        font-size: 17px;
+    }
+
+    .sectionTitle {
+        font-size: 30px;
+    }
+
+    .statValue {
+        font-size: 40px;
+    }
+}

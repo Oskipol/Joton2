@@ -1,0 +1,148 @@
+.main {
+    min-height: 100vh;
+    padding: 140px 24px 100px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ipBox {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #0a0a0a;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 28px 40px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    font-family: var(--font-geist-mono), monospace;
+}
+
+.ipBox:hover {
+    border-color: rgba(10, 114, 239, 0.4);
+    box-shadow: 0 0 0 4px rgba(10, 114, 239, 0.06);
+}
+
+.ipAddress {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    color: var(--foreground);
+}
+
+.copyLabel {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-family: inherit;
+    transition: color 0.2s ease;
+}
+
+.ipBox:hover .copyLabel {
+    color: var(--link-blue);
+}
+
+.hint {
+    font-size: 13px;
+    color: var(--text-tertiary);
+}
+
+/* INFO GRID */
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.infoCard {
+    background: #0a0a0a;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.infoTitle {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.4px;
+    color: var(--foreground);
+}
+
+.infoText {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+.infoText strong {
+    color: var(--foreground);
+    font-weight: 500;
+}
+
+.infoList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.infoList li {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    padding-left: 16px;
+    position: relative;
+}
+
+.infoList li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--link-blue);
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .infoGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .ipAddress {
+        font-size: 28px;
+    }
+
+    .ipBox {
+        padding: 20px 24px;
+        gap: 16px;
+    }
+}
